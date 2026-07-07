@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f2ff;
+    color: #333333;
+}
+header {
+    background-color: #4c1d95;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+.container {
+    display: flex;
+    gap: 30px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+.imagem-area {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+.imagem-area img {
+    max-width: 100%;
+    border-radius: 12px;
+}
+.formulario {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.formulario h2 {
+    color: #4c1d95;
+}
+label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+input {
+    margin-top: 5px;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #cccccc;
+    border-radius: 8px;
+}
+input:focus {
+    outline: none;
+    border-color: #7c3aed;
+}
+button {
+    margin-top: 25px;
+    background-color: #7c3aed;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.mensagem {
+    font-size: 14px;
+    margin: 5px 0 0;
+}
+.erro {
+    color: #dc2626;
+}
+.sucesso {
+    color: #16a34a;
+}
+#mensagemFinal {
+    font-weight: bold;
+    margin-top: 20px;
+}
+footer {
+    background-color: #4c1d95;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}
